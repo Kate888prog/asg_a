@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/demos/examples/example41.component.scss"],
+  "sourcesContent": [".drag-message {\n  position: absolute;\n  display: inline-block;\n  padding: 4px 10px;\n  background: #e0e0e0;\n  border: 1px solid gray;\n  z-index: 99999;\n  border-radius: 8px;\n  box-shadow: 2px 2px 6px silver;\n}\n\n.grid-header {\n  display: flex;\n  align-items: center;\n  box-sizing: border-box;\n  font-weight: bold;\n  height: 35px;\n  padding-left: 8px;\n  width: 100%;\n}\n\n.recycle-bin {\n  background: transparent;\n  cursor: default;\n  width: 120px;\n  border: 2px solid #e4e4e4;\n  background: beige;\n  padding: 4px;\n  font-size: 12pt;\n  font-weight: bold;\n  color: black;\n  text-align: center;\n  border-radius: 10px;\n\n  &.drag-dropzone {\n    border: 2px dashed pink;\n  }\n  &.drag-hover {\n    background: pink;\n    cursor: crosshair;\n  }\n}\n"],
+  "mappings": ";AAAA,CAAA;AACE,YAAA;AACA,WAAA;AACA,WAAA,IAAA;AACA,cAAA;AACA,UAAA,IAAA,MAAA;AACA,WAAA;AACA,iBAAA;AACA,cAAA,IAAA,IAAA,IAAA;;AAGF,CAAA;AACE,WAAA;AACA,eAAA;AACA,cAAA;AACA,eAAA;AACA,UAAA;AACA,gBAAA;AACA,SAAA;;AAGF,CAAA;AACE,cAAA;AACA,UAAA;AACA,SAAA;AACA,UAAA,IAAA,MAAA;AACA,cAAA;AACA,WAAA;AACA,aAAA;AACA,eAAA;AACA,SAAA;AACA,cAAA;AACA,iBAAA;;AAEA,CAbF,WAaE,CAAA;AACE,UAAA,IAAA,OAAA;;AAEF,CAhBF,WAgBE,CAAA;AACE,cAAA;AACA,UAAA;;",
+  "names": []
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/demos/examples/example39.component.scss"],
+  "sourcesContent": [".demo39 {\n  .badge {\n    display: none;\n    &.fully-loaded {\n      display: inline-flex;\n    }\n  }\n}"],
+  "mappings": ";AACE,CAAA,OAAA,CAAA;AACE,WAAA;;AACA,CAFF,OAEE,CAFF,KAEE,CAAA;AACE,WAAA;;",
+  "names": []
+}

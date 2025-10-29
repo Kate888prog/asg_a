@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;aa48e2e9e801fb55769967722ebceca22d166ea362fcc665b484a99490c1edfc;D:/Programming/Go/webMIOvid/try edgrid/frameworks/angular-slickgrid/src/demos/examples/example47-rowdetail.component.ts"],
+  "sourcesContent": [".detail-label { display: inline-flex; align-items: center; gap: 4px; padding: 4px; }"],
+  "mappings": ";AAAA,CAAC;AAAe,WAAS;AAAa,eAAa;AAAQ,OAAK;AAAK,WAAS;AAAK;",
+  "names": []
+}

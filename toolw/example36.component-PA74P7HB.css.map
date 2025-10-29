@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/demos/examples/example36.component.scss"],
+  "sourcesContent": ["input[type=number].narrow {\n  height: 32px;\n  width: 50px;\n  border: 1px solid #c0c0c0;\n  border-radius: 3px;\n}\n\n#grid36 {\n  .slick-row:not(.slick-group) >.cell-unselectable {\n    background: #ececec !important;\n    font-weight: bold;\n  }\n\n  .text-sub-total {\n    font-style: italic;\n    color: rgb(33, 80, 115) !important;\n  }\n  .text-taxes {\n    font-style: italic;\n    color: rgb(198, 89, 17);\n  }\n  .text-total {\n    font-weight: bold;\n    color: rgb(0, 90, 158);\n  }\n}"],
+  "mappings": ";AAAA,KAAA,CAAA,YAAA,CAAA;AACE,UAAA;AACA,SAAA;AACA,UAAA,IAAA,MAAA;AACA,iBAAA;;AAIA,CAAA,OAAA,CAAA,SAAA,KAAA,CAAA,aAAA,EAAA,CAAA;AACE,cAAA;AACA,eAAA;;AAGF,CALA,OAKA,CAAA;AACE,cAAA;AACA,SAAA,IAAA,EAAA,EAAA,EAAA,EAAA;;AAEF,CATA,OASA,CAAA;AACE,cAAA;AACA,SAAA,IAAA,GAAA,EAAA,EAAA,EAAA;;AAEF,CAbA,OAaA,CAAA;AACE,eAAA;AACA,SAAA,IAAA,CAAA,EAAA,EAAA,EAAA;;",
+  "names": []
+}

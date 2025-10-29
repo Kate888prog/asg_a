@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["angular:styles/component:css;dc741e542cda216209bec5c8c92bca01dd61c5059b7fcdf2b5d1141971cff6d6;D:/Programming/Go/webMIOvid/try edgrid/frameworks/angular-slickgrid/src/demos/examples/example10.component.ts"],
+  "sourcesContent": [".col-sm-1{ max-width: 70px }"],
+  "mappings": ";AAAA,CAAC;AAAU,aAAW;AAAK;",
+  "names": []
+}

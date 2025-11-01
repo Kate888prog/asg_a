@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/demos/examples/example26.component.scss"],
-  "sourcesContent": ["h3 {\n  font-style: normal;\n  color: #3d3d3d;\n}\n\n#slickGridContainer-grid22 {\n  /* you can change all filters heights via CSS variable */\n  --slick-header-input-height: 34px;\n\n  .slickgrid-container {\n    .slick-headerrow-column {\n      .ng-input {\n        input {\n          height: 100%;\n        }\n      }\n    }\n  }\n}\n\n.slick-headerrow-column ng-component,\n.ng-select {\n  width: 100%;\n}\n\n.ng-select-focused {\n  box-shadow: 0 0 0 0.25rem #0d6efd40;\n}\n\n.cell-menu-dropdown {\n  border: 1px solid #a3a3a3;\n  border-radius: 5px;\n  display: flex;\n  align-items: center;\n  height: 100%;\n  width: max-content;\n  padding: 0 14px;\n  cursor: pointer;\n  &:hover {\n    background-color: #a3a3a3;\n    color: #ffffff;\n  }\n\n  .mdi-chevron-down {\n    margin-left: 5px;\n  }\n}\n"],
-  "mappings": ";AAAA;AACE,cAAA;AACA,SAAA;;AAGF,CAAA;AAEE,+BAAA;;AAKM,CAPR,0BAOQ,CAAA,oBAAA,CAAA,uBAAA,CAAA,SAAA;AACE,UAAA;;AAOV,CARQ,uBAQR;AAAA,CAAA;AAEE,SAAA;;AAGF,CAAA;AACE,cAAA,EAAA,EAAA,EAAA,QAAA,KAAA,EAAA,EAAA,GAAA,EAAA,GAAA,EAAA;;AAGF,CAAA;AACE,UAAA,IAAA,MAAA;AACA,iBAAA;AACA,WAAA;AACA,eAAA;AACA,UAAA;AACA,SAAA;AACA,WAAA,EAAA;AACA,UAAA;;AACA,CATF,kBASE;AACE,oBAAA;AACA,SAAA;;AAGF,CAdF,mBAcE,CAAA;AACE,eAAA;;",
-  "names": []
-}

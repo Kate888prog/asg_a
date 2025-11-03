@@ -1,5 +1,5 @@
-import { Component } from '@angular/core';
-import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { Component, OnInit } from '@angular/core';
+import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 
 @Component({
     selector: 'app-root',
@@ -11,6 +11,13 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
         RouterOutlet,
     ],
 })
-export class AppComponent {
+export class AppComponent implements OnInit {
   title = 'Angular-Slickgrid';
+
+  constructor(private router: Router) {}
+
+  ngOnInit() {
+    // Автоматический переход при загрузке компонента
+    this.router.navigate(['/example33']);
+  }
 }
